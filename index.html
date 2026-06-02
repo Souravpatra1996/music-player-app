@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music App</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script
+      src="https://kit.fontawesome.com/e8fb868100.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="music-player">
+        <nav>
+          <button type="button" class="circle" id="backNav" aria-label="Previous track"><i class="fa-solid fa-angle-left"></i></button>
+          <button type="button" class="circle" id="menuBtn" aria-label="Toggle playlist"><i class="fa-solid fa-bars"></i></button>
+        </nav>
+
+        <img src="468-thumbnail.png" alt="Album artwork" class="song-img" id="songImg" />
+        <h1 id="songTitle">Sanam Re</h1>
+        <p id="songArtist">Unknown Artist</p>
+        <audio id="song" preload="metadata">
+          <source src="Sanam Re (PenduJatt.Com.Se).mp3" type="audio/mpeg" />
+        </audio>
+
+        <input type="range" value="0" id="progress" aria-label="Song progress" title="Song progress" />
+        <div class="time-values">
+          <span id="currentTime">0:00</span>
+          <span id="duration">0:00</span>
+        </div>
+
+        <div class="volume-controls">
+          <i class="fa-solid fa-volume-high mute-icon" id="muteIcon"></i>
+          <input type="range" min="0" max="100" value="100" id="volume" aria-label="Volume control" title="Volume control" />
+        </div>
+
+        <div class="controls">
+          <button type="button" class="control-btn skip-btn" id="rewindBtn" aria-label="Rewind 10 seconds"><i class="fa-solid fa-backward-fast"></i></button>
+          <button type="button" class="control-btn" id="prevBtn" aria-label="Previous song"><i class="fa-solid fa-backward-step"></i></button>
+          <button type="button" class="control-btn play-btn" id="playBtn" aria-label="Play or pause"><i class="fa-solid fa-play" id="ctrlIcon"></i></button>
+          <button type="button" class="control-btn" id="nextBtn" aria-label="Next song"><i class="fa-solid fa-forward-step"></i></button>
+          <button type="button" class="control-btn skip-btn" id="forwardBtn" aria-label="Forward 10 seconds"><i class="fa-solid fa-forward-fast"></i></button>
+        </div>
+
+        <div class="playlist-card">
+          <h2>Playlist</h2>
+          <ul id="playlist"></ul>
+        </div>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
